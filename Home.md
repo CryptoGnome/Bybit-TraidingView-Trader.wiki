@@ -17,7 +17,7 @@ Bybit TradingView Trader is a bot that connects with your gmail account and watc
 
 **You can use our link here:**
 
-https://www.bybit.com/home/en/index.html?affiliate_id=767&group_id=213&group_type=1
+https://www.bybit.com/app/register?affiliate_id=767&language=en&group_id=710&group_type=1
 
 **You can Register your UID with the BOT here:**
 

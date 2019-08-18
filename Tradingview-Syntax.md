@@ -8,6 +8,7 @@ Items on the **RIGHT** of the **=** are **ALWAYS** _UPPERCASE_ and are definable
 
 **Currently you are able to define the following options:**
 
+- **symbol** = **BTCUSD , ETHUSD, XRPUSD, EOSUSD**
 - **direction** = **BUY** or **SELL**
 - **amount** = Any integer greater than 10
 - **close_position** = **TRUE** or **FALSE** (If an alert is fired where this is = TRUE it will only close the open position, if FALSE it will ignore)

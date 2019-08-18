@@ -20,7 +20,7 @@ Edit Settings.py file with text editor to choose if you are using SMS or not.
 
 ------------------
 
-#### How to Start the Bot:
+### How to Start the Bot:
 
 Use the Included .bat file named _**Monitor**_ to launch the PM2 screen.
 

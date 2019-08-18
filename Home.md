@@ -31,8 +31,6 @@ https://discord.gg/4gBBGjz
 ------------------------------
 **Grab the Latest Release here:**
 
-RELEASE LINK HERE
-
 https://github.com/CryptoGnome/Bybit-TraidingView-Trader/releases
---------------------------------
+
 

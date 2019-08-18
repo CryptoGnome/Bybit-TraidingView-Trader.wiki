@@ -33,4 +33,8 @@ https://discord.gg/4gBBGjz
 
 https://github.com/CryptoGnome/Bybit-TraidingView-Trader/releases
 
+**Video Overview:**
+
+https://youtu.be/QsYq0iJb0_Y
+
 

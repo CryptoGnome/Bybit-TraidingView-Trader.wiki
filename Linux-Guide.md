@@ -1,4 +1,4 @@
-Linux Ubuntu 18.04 installation .
+Linux Ubuntu 18.04 installation (Thanks John106 for contributing!)
 
 Upload the directory to the user folder for example: home/username/Bybit-Bot
 

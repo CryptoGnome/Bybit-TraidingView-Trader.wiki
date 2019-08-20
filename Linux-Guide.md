@@ -1,3 +1,5 @@
+_Big Thanks to @John106#9528 for contributing this!_
+
 Upload the directory to the user folder for example: home/username/Bybit-Bot
 
 You need to install Wine (Win emulator for Linux) to start executables. Use (No)VNC or an x-forwarder session to setup wine for the first time.

@@ -1,4 +1,5 @@
 _Big Thanks to @John106#9528 for contributing this!_
+-----------------
 
 Upload the directory to the user folder for example: home/username/Bybit-Bot
 

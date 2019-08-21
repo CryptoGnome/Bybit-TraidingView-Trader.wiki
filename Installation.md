@@ -10,6 +10,10 @@ https://nodejs.org/dist/v12.8.0/node-v12.8.0-x64.msi
 
 Run the included .bat file named  _**Install PM2**_ to install PM2 on your system, this handles crashes and restarts the bot if there are every fatal errors.
 
+**Update PM2:**
+
+Open CMD promote then run this: http://pm2.keymetrics.io/docs/usage/update-pm2/
+
 **Edit The Files:**
 
 Edit the keys.py file, enter your Auth key & Bybit API keys here.

@@ -1,3 +1,7 @@
+**Installation Video:**
+
+https://youtu.be/d1DmmYrkqBA
+
 **Install Node JS:**
 
 https://nodejs.org/dist/v12.8.0/node-v12.8.0-x64.msi

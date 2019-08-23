@@ -7,6 +7,8 @@ https://youtu.be/d1DmmYrkqBA
 https://nodejs.org/dist/v12.8.0/node-v12.8.0-x64.msi
 
 - Update NODE JS TO LATEST VERSION IN CMD PROMPT USING: **npm install -g npm**
+
+
 **Install PM2:**
 
 Run the included .bat file named  _**Install PM2**_ to install PM2 on your system, this handles crashes and restarts the bot if there are every fatal errors.

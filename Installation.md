@@ -24,6 +24,16 @@ Go to Google Account (Click on Picture in Email Top Right Corner --> Security --
 App passwords ---> Select App (Other) ---> 
 Then Name it DEGEN BOT - Hit Generate... This is your password.
 ```
+
+**EDIT THIS SETTING IN YOUR GMAIL INBOX!** 
+
+(It prevents your emails from grouping up so the bot can read them properly.)
+
+https://imgur.com/mAWAURG 
+
+---------------
+
+
 Edit Settings.py file with text editor to choose if you are using SMS or not.
 
 ------------------

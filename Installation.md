@@ -15,7 +15,7 @@ Run the included .bat file named  _**Install PM2**_ to install PM2 on your syste
 
 **Update PM2:**
 
-Open CMD promote then run this: http://pm2.keymetrics.io/docs/usage/update-pm2/
+Open CMD promopt then run this: **npm install pm2 -g**
 
 **Edit The Files:**
 

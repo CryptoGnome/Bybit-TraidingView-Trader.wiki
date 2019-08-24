@@ -59,3 +59,12 @@ Check the service status
 
 Log check for Diagnosis
 - sudo journalctl -u Bybit-Bot.service
+
+------------------------------------------------
+## Update Instructions:
+
+- Stop the service : #  sudo systemctl stop Bybit-Bot.service
+- Delete the old folder except the files keys.py and settings.py
+- Check if you have a debug.log file if not add a new debug.log file.
+- Now restart the deamon : #  sudo systemctl daemon-reload
+- Check the service status : # sudo systemctl status Bybit-Bot.service

@@ -1,6 +1,6 @@
 **Suggested VPS: USE WINDOOWS 10**
 
-https://coinbotvps.com/
+
 
 ------------------
 

@@ -21,7 +21,14 @@ Run the included .bat file named  _**Install PM2**_ to install PM2 on your syste
 
 **Update PM2:**
 
-Open CMD promopt then run this: **npm install pm2 -g**
+Open CMD promopt then run this: 
+
+**npm install pm2 -g**
+
+Then this:
+
+**pm2 update**
+
 
 **Edit The Files:**
 

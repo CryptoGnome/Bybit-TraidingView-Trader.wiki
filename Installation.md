@@ -1,3 +1,9 @@
+**Suggested VPS: USE WINDOOWS 10**
+
+https://coinbotvps.com/
+
+------------------
+
 **Installation Video:**
 
 https://youtu.be/d1DmmYrkqBA
